@@ -1,10 +1,4 @@
 # Welcome to the SearchMyData App wiki!
-### Index
-1. [Description](https://github.com/AMProduction/SearchMyData/wiki/_new#1-description)
-2. [Software requirements](https://github.com/AMProduction/SearchMyData/wiki/_new#2-software-requirements)
-3. [Changelog](https://github.com/AMProduction/SearchMyData/wiki/_new#3-changelog)
-4. [How to use](https://github.com/AMProduction/SearchMyData/wiki/_new#4-how-to-use)  
-***
 ## 1. Description
 The app gives the possibility to perform a search into the Ukrainian government Open data portal datasets.  
 At this moment (end of November 2021) integrated the missing person register and the wanted person register.  
