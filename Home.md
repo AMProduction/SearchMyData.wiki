@@ -1,4 +1,4 @@
-# Welcome to the SearchMyData wiki!
+# Welcome to the SearchMyData App wiki!
 ### Index
 1. [Description](https://github.com/AMProduction/SearchMyData/wiki/_new#1-description)
 2. [Software requirements](https://github.com/AMProduction/SearchMyData/wiki/_new#2-software-requirements)
