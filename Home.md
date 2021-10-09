@@ -1,7 +1,7 @@
 # Welcome to the SearchMyData App wiki!
 ## 1. Description
 The app gives the possibility to perform a search into the Ukrainian government Open data portal datasets.  
-At this moment (end of November 2021) integrated the missing person register and the wanted person register.  
+At this moment (October 2021) integrated the missing person register, the wanted person register, and the Unified register of debtors.  
 A search could be performed in any of the three languages: Russian, Ukrainian, and English. Results are showing only in English.
 To avoid overwhelming screen output the first 10 results are shown. Whole results datasets are saving into HTML files.
 
@@ -12,6 +12,15 @@ To avoid overwhelming screen output the first 10 results are shown. Whole result
 
 ***
 ## 3. Changelog
+### v1.2. Release. 09/10/2021
+* Integrated [Unified register of debtors](https://data.gov.ua/dataset/506734bf-2480-448c-a2b4-90b6d06df11e) 
+* Get ZIP archive
+* Unzip resources
+* Read and parse huge CSV
+* Convert huge CSV to JSON
+* Purging temp files
+* Added performance metric into the log file: requests execution time
+
 ### v1.0. First release. 26/09/2021
 * JSON downloading, parsing, and saving into MongoDB
 * Full-text search into datasets
