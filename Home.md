@@ -15,6 +15,11 @@ To avoid overwhelming screen output the first 10 results are shown. Whole result
 * SSD
 ***
 ## 3. Changelog
+### v1.7. Release. 28/10/2021
+* **Switched to Python 3.10.0**
+* Added the run script
+* Added requirements.txt
+
 ### v1.6. Release. 27/10/2021
 * Big refactoring and code optimization
 
