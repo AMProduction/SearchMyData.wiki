@@ -17,6 +17,9 @@ To avoid overwhelming screen output the first 10 results are shown. Whole result
 * SSD
 ***
 ## 3. Changelog
+### [v1.8.5. Release.](https://github.com/AMProduction/SearchMyData/releases/tag/v1.8.5) 20/11/2021
+* Refactoring to implement [PEP 8](https://www.python.org/dev/peps/pep-0008/)
+
 ### [v1.8. Release.](https://github.com/AMProduction/SearchMyData/releases/tag/v1.8) 04/11/2021
 * Performance optimization
 * Refactoring
